@@ -1,1 +1,1 @@
-test
+![](http://shirotakeda.org/assets/galleries/54/big_gams-basic-white.png)
